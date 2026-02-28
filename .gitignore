@@ -28,7 +28,7 @@ ENV/
 
 # Environment Variables
 .env
-
+.env.template
 # Project Specific
 logs/
 pipeline.log
